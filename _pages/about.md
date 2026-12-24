@@ -2,14 +2,14 @@
 layout: about
 title: About
 permalink: /
-subtitle: PhD candidate in astronomy & AI · NAOC · LMU Munich
+subtitle: AI Researcher · LLM Inference & AI Systems
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
   address: >
-    <p>Munich, Germany</p>
+    <p>Beijing, China</p>
 
 announcements:
   enabled: true
@@ -22,6 +22,6 @@ social: true
 nav: true
 ---
 
-I am **Xiaoxiong Zuo (左肖雄)**, a Ph.D. Candidate at **National Astronomical Observatories, CAS (NAOC)**, advised by Prof. [Chenzhou Cui](https://www.lamost.org/~cb/), and currently a visiting Ph.D. student at **Ludwig Maximilian University of Munich (LMU)**, working with Prof. [Daniel Gruen](https://www.physik.lmu.de/en/about-us/people/contact-page/daniel-gruen-ba89d54b.html).
+I am an AI researcher based in Beijing, focusing on efficient large language model inference and deployment, heterogeneous computing, and AI systems for resource-constrained devices.
 
-My research focuses on applying **Deep Learning** and **Foundation Models** to astronomical data processing. I am passionate about AI algorithms and currently looking for job opportunities.
+I earned my PhD in 2026, conducting doctoral research at the National Astronomical Observatories, Chinese Academy of Sciences (NAOC), and visiting research at LMU Munich. My doctoral work focused on machine learning and foundation models for astronomical time series, including FALCO.
